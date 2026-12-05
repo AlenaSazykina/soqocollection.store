@@ -418,15 +418,5 @@ soqo_tests/
 - `test_https_redirect` — SEO-02
 - `test_404_page` — ОШБ-01, ОШБ-02, ОШБ-03
 
-## Как запускать
 
-```bash
-cd soqocollection.store
-pip install -r requirements.txt
-pytest                    # все 161 кейс (~85 c)
-pytest -m "not browser"   # только HTTP-проверки, без браузера
-pytest -m browser         # только e2e в Chromium
-```
 
-Браузер для e2e: `playwright install chromium` (без него browser-тесты аккуратно пропускаются). 
-Базовый URL переопределяется переменной `SOQO_BASE_URL`.
